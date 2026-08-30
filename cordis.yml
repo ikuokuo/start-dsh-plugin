@@ -1,0 +1,6 @@
+- insert:
+    - id: start-dsh-plugin
+      name: './src/index.ts'
+      config:
+        greeting: 'Hi there'
+        maxRetries: 5

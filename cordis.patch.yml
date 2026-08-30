@@ -1,0 +1,6 @@
+- insert:
+    - id: start-dsh-plugin
+      name: start-dsh-plugin
+      config:
+        greeting: 'Hi'
+        maxRetries: 5
